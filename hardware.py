@@ -2,6 +2,7 @@
 from machine import Pin, PWM
 from modules.lcd import LCD
 from modules.button import Button
+from modules.potentiometer import Potentiometer
 
 # Configuration de l'écran
 __RS_PIN       = Pin.board.D12
@@ -22,6 +23,9 @@ lcd = LCD(rs=__RS_PIN,
 # Configuration du buzzer
 BUZZER_PIN = Pin.board.D13
 buzzer = PWM(BUZZER_PIN, freq=440, duty_u16=0)
+
+# Configuration du potentiomètre
+potentiometer = Potentiometer(Pin.board.A0)
 
 # Configuration des boutons
 previous_btn = Button(Pin.board.D6)
