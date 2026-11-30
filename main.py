@@ -1,9 +1,10 @@
-from hardware import *
-from time import sleep
-from hardware import lcd
-from modules.buzzer import play_melody
 
-lcd.clear()
-lcd.move_to(0,0)
-lcd.putstr("- MODE -")
-lcd.move_to(0,1)
+from machine import ADC, Pin
+from time import sleep_ms
+
+pot = ADC(Pin.board.A0)
+
+while True:
+    value = pot.read()
+    print(value)
+    sleep_ms(200)
