@@ -22,3 +22,9 @@ lcd = LCD(rs=__RS_PIN,
 # Configuration du buzzer
 BUZZER_PIN = Pin.board.D13
 buzzer = PWM(BUZZER_PIN, freq=440, duty_u16=0)
+
+# Configuration des boutons
+previous_btn = Button(Pin.board.D6)
+next_btn = Button(Pin.board.D5)
+select_btn = Button(Pin.board.D4)
+power_btn = Button(Pin.board.D3)
