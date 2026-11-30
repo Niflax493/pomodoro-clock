@@ -1,11 +1,7 @@
+from hardware import *
+from time import sleep
 
-from machine import ADC, Pin
-from time import sleep_ms
-
-pot = ADC(Pin.board.A0)
-
-print("starting")
-while True:
-    value = pot.read()
-    print(value)
-    sleep_ms(200)
+lcd.clear()
+lcd.move_to(0,0)
+lcd.putstr("- MODE -")
+lcd.move_to(0,1)

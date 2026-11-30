@@ -1,5 +1,7 @@
 from machine import ADC
 
+MAX_POT_VALUE = 4095
+
 class Potentiometer:
     def __init__(self, pin, min_minutes=1, max_minutes=60):
         self.adc = ADC(pin)
@@ -10,7 +12,7 @@ class Potentiometer:
         value = self.adc.read()
 
         minutes = self.min_minutes + (
-            value * (self.max_minutes - self.min_minutes) // 4095
+            value * (self.max_minutes - self.min_minutes) // MAX_POT_VALUE
         )
 
         return minutes

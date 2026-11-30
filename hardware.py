@@ -1,8 +1,9 @@
 # Configuration des composantes physiques (boutons, écrans, LEDs, etc.)
 from machine import Pin, PWM
 from modules.lcd import LCD
-from modules.button import Button
+from modules.buzzer import Buzzer
 from modules.potentiometer import Potentiometer
+from modules.button import Button
 
 # Configuration de l'écran
 __RS_PIN       = Pin.board.D12
@@ -21,8 +22,7 @@ lcd = LCD(rs=__RS_PIN,
           contrast_pin=__CONTRAST_PIN)
 
 # Configuration du buzzer
-BUZZER_PIN = Pin.board.D13
-buzzer = PWM(BUZZER_PIN, freq=440, duty_u16=0)
+buzzer = Buzzer(Pin.board.D13)
 
 # Configuration du potentiomètre
 potentiometer = Potentiometer(Pin.board.A0)
