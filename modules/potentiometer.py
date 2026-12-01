@@ -1,5 +1,5 @@
 from machine import ADC
-from pomodoro_settings import MIN_DURATION_MINUTES, MAX_DURATION_MINUTES
+from modules.pomodoro_settings import MIN_DURATION_MINUTES, MAX_DURATION_MINUTES
 
 MAX_POT_VALUE = 4095
 
