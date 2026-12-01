@@ -14,13 +14,13 @@ Notre horloge reprend ce principe et propose deux modes: un mode automatique (AU
 
 ## Matériel
 
-* 1 × Arduino Nano ESP32 avec des barrettes de broches soudées
-* 1 × breadboard (plaque d'essai)
-* 1 × écran LCD 8 x 2
-* 1 × buzzer passif
-* 1 × potentiomètre
-* 4 × boutons-poussoirs à deux broches
-* Fils de connexion (jumpers)
+- 1 × Arduino Nano ESP32 avec des barrettes de broches soudées
+- 1 × breadboard (plaque d'essai)
+- 1 × écran LCD 8 x 2
+- 1 × buzzer passif
+- 1 × potentiomètre
+- 4 × boutons-poussoirs à deux broches
+- Fils de connexion (jumpers)
 
 ## Branchement des composants
 
@@ -55,6 +55,8 @@ Le schéma ci-dessous présente les connexions entre les composants et l'Arduino
 
 1. Brancher le matériel selon le schéma.
 2. Vérifier les connexion avant de commencer.
+
+[À réviser]
 
 ### 2. Obtenir le code source
 
@@ -94,8 +96,16 @@ Il est également possible de télécharger le projet au format ZIP depuis GitHu
 - [À compléter]
 
 ## Crédits et mentions
+
 ### Équipe
-**Camille Leclerc** - Rôle
-**Sarah Ouakil** - Rôle
+
+- **Camille Leclerc** - Rôle
+- **Sarah Ouakil** - Rôle
+
 ### Déclaration d’utilisation de l’IA
-Avec l’accord de la personne enseignante, un outil d’intelligence artificielle générative (Claude, version [version]) a été utilisé dans le cadre de ce projet pour [principaux usages ici]. Tout contenu généré a été vérifié, corrigé et validé par l’équipe.
+
+Avec l’accord de la personne enseignante, un outil d’intelligence artificielle générative (Claude, version [version]) a été utilisé durant le développement du projet.
+
+Il a servi à obtenir des pistes de départ pour certaines parties du code, à comprendre des concepts de programmations embarquée et à déboguer certains problèmes rencontrés. Il a également été utilisé pour obtenir de l'aide avec la rédaction de la documentation, notamment la mise en forme du README.
+
+Les suggestions obtenues ont été examinées, adaptées et vérifiées par les membres de l'équipe. Le code et la documentation finaux ont été révisés par l'équipe.
