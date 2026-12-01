@@ -1,17 +1,19 @@
 # Horloge Pomodoro
+
 L'horloge Pomodoro est un projet réalisé dans le cadre de notre cours de programmation embarquée. Elle permet de gérer des périodes de travail et de pause à l'aide d'un minuteur physique.
 
 Elle s'adresse principalement aux étudiants et aux personnes qui souhaitent mieux organiser leur temps. L'idée est d'offrir une alternative aux applications de productivité sur téléphone, qui peuvent parfois devenir une source de distraction.
 
-![Wiring diagram](img/diagram.png)
-*Diagrame réalisé avec Cirkit Design*
 ## Qu'est-ce que la technique Pomodoro?
+
 La technique Pomodoro est une méthode de gestion du temps qui consiste à alterner des périodes de travail concentré et de courtes pauses.
 
 Une séance traditionnelle dure 25 minutes, suivie d'une pause de 5 minutes. Après la pause, une nouvelle séance de travail commence. Ces durées peuvent toutefois être adaptées selon les préférences de chacun.
 
 Notre horloge reprend ce principe et propose deux modes: un mode automatique (AUTO), avec des durées prédéfinies, et un mode personnalisé (CUSTOM), qui permet à l'utilisateur de choisir la durée de ses séances.
+
 ## Matériel
+
 * 1 × Arduino Nano ESP32 avec des barrettes de broches soudées
 * 1 × breadboard (plaque d'essai)
 * 1 × écran LCD 8 x 2
@@ -19,6 +21,33 @@ Notre horloge reprend ce principe et propose deux modes: un mode automatique (AU
 * 1 × potentiomètre
 * 4 × boutons-poussoirs à deux broches
 * Fils de connexion (jumpers)
+
+## Branchement des composants
+
+Le schéma ci-dessous présente les connexions entre les composants et l'Arduino Nano ESP32.
+
+![Wiring diagram](img/diagram.png)
+*Schéma réalisé avec Cirkit Designer.*
+
+### Attribution des broches
+
+| Composant              | Broche de l'Arduino |
+| ---------------------- | ------------------- |
+| Buzzer                 | D13                 |
+| Potentiomètre          | A0                  |
+| Bouton précédent       | D6                  |
+| Bouton suivant         | D5                  |
+| Bouton de sélection    | D4                  |
+| Bouton d'alimentation  | D3                  |
+| LCD - RS               | D12                 |
+| LCD - E                | D11                 |
+| LCD - D4               | D10                 |
+| LCD - D5               | D9                  |
+| LCD - D6               | D8                  |
+| LCD - D7               | D7                  |
+| LCD - Contraste        | D2                  |
+
+*Les connexions d'alimentation et GND sont également nécessaires. Consultez le schéma pour les détails.*
 ## Instructions
 ## Crédits et mentions
 ### Équipe
