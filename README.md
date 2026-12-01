@@ -48,7 +48,37 @@ Le schéma ci-dessous présente les connexions entre les composants et l'Arduino
 | LCD - Contraste        | D2                  |
 
 *Les connexions d'alimentation et GND sont également nécessaires. Consultez le schéma pour les détails.*
-## Instructions
+
+## Installation et exécution
+
+### 1. Préparer le matériel
+
+1. Brancher le matériel selon le schéma.
+2. Vérifier les connexion avant de commencer.
+
+### 2. Obtenir le code source
+
+Cloner le dépôt Git avec la commande suivante:
+
+```bash
+git clone https://github.com/Niflax493/pomodoro-clock.git
+```
+
+Il est également possible de télécharger le projet au format ZIP depuis GitHub.
+
+### 3. Préparer l'environnement logiciel
+
+- Installer [Visual Studio Code](https://code.visualstudio.com/).
+- Installer l'extention PyMakr.
+- Installer MicroPython sur l'Arduino Nano ESP32, si ce n'est pas déjà fait.
+- Connecter la carte à l'ordinateur et configurer la connexion dans PyMakr.
+
+[Note: Mettre d'autres détails de configuration]
+
+### 4. Exécuter le programme
+
+[À faire]
+
 ## Crédits et mentions
 ### Équipe
 **Camille Leclerc** - Rôle
