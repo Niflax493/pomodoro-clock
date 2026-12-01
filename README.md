@@ -79,6 +79,20 @@ Il est également possible de télécharger le projet au format ZIP depuis GitHu
 
 [À faire]
 
+## Fonctions principales
+
+- **Mode AUTO:** utilise des durées prédéfinies de 25 minutes de travail et de 5 minutes de pause.
+- **Mode CUSTOM :** permet de choisir la durée des périodes de travail et de pause à l'aide du potentiomètre.
+- **Affichage:** présente les informations du minuteur sur l'écran LCD.
+- **Commandes:** permet de naviguer dans les menus et de contrôler le minuteur à l'aide des boutons.
+- **Signal sonore:** utilise le buzzer pour signaler certains événements du minuteur.
+
+[À compléter au fur et à mesure]
+
+## Limites connues
+
+- [À compléter]
+
 ## Crédits et mentions
 ### Équipe
 **Camille Leclerc** - Rôle
