@@ -10,7 +10,7 @@ La technique Pomodoro est une méthode de gestion du temps qui consiste à alter
 
 Une séance traditionnelle dure 25 minutes, suivie d'une pause de 5 minutes. Après la pause, une nouvelle séance de travail commence. Ces durées peuvent toutefois être adaptées selon les préférences de chacun.
 
-Notre horloge reprend ce principe et propose deux modes: un mode automatique (AUTO), avec des durées prédéfinies, et un mode personnalisé (CUSTOM), qui permet à l'utilisateur de choisir la durée de ses séances.
+Notre horloge reprend ce principe et propose deux modes: un mode automatique (DEFAULT), avec des durées prédéfinies, et un mode personnalisé (CUSTOM), qui permet à l'utilisateur de choisir la durée de ses séances.
 
 ## Matériel
 
@@ -83,11 +83,11 @@ Il est également possible de télécharger le projet au format ZIP depuis GitHu
 
 ## Fonctions principales
 
-- **Mode AUTO:** utilise des durées prédéfinies de 25 minutes de travail et de 5 minutes de pause.
+- **Mode DEFAULT:** utilise des durées prédéfinies de 25 minutes de travail et de 5 minutes de pause.
 - **Mode CUSTOM:** permet de choisir la durée des périodes de travail et de pause à l'aide du potentiomètre.
-- Présente des informations du minuteur sur l'écran LCD.
-- Capacité de naviguer dans les menus et de contrôler le minuteur à l'aide des boutons.
-- Utilise le buzzer pour signaler les événements du minuteur.
+- Présentation des informations du minuteur sur l'écran LCD.
+- Navigation dans les menus contrôle du minuteur à l'aide des boutons.
+- Utilisation du buzzer pour signaler les événements du minuteur.
 
 [À compléter au fur et à mesure]
 
