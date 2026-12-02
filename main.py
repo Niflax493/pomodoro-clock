@@ -1,17 +1,17 @@
 from hardware import *
-from time import sleep
-from modules.pomodoro_settings import PomodoroSettings
-from modules.menu import Menu
+import modules.menus as menus
 
-main_menu = Menu("- MODE -", ["DEFAULT", "CUSTOM"])
-
-settings = PomodoroSettings()
-main_menu.go_to()
-current_menu = main_menu
+menus.current_menu.go_to()
 
 while True:
     if select_btn.is_clicked():
-        current_menu.go_next()
+        menus.current_menu.go_next()
+        
+    if next_btn.is_clicked():
+        menus.current_menu.run_current_option()
+        
+    if previous_btn.is_clicked():
+        menus.go_back()
         
     for b in buttons:
             b.update()
