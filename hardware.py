@@ -32,3 +32,8 @@ previous_btn = Button(Pin.board.D6)
 next_btn = Button(Pin.board.D5)
 select_btn = Button(Pin.board.D4)
 power_btn = Button(Pin.board.D3)
+buttons = (
+    previous_btn, 
+    next_btn, 
+    select_btn, 
+    power_btn)
