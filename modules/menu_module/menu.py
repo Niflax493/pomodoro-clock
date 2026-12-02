@@ -29,11 +29,6 @@ class Menu:
         self.option %= self.size
         self.go_to()
         
-    def go_prev_menu(self):
-        if self.previous is not None:
-            print("prev click")
-            self.previous.go_to()
-        
     def run_current_option(self):
         return self.__get_current_option__().run()
     
