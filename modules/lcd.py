@@ -70,5 +70,6 @@ class LCD:
         self.command(0x80 | (offsets[row] + col))
  
     def putstr(self, text):
+        print(text)
         for ch in text:
             self._send(ord(ch), 1)
