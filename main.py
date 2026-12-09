@@ -2,6 +2,9 @@ from hardware import *
 import modules.menus as menus
 from modules.pomodoro_timer import IDLE
 from time import sleep
+from modules.power_control import PowerControl
+
+power_control = PowerControl(power_btn)
 
 menus.current_menu.go_to()
 
@@ -44,3 +47,5 @@ while True:
 
     for b in buttons:
         b.update()
+
+    power_control.update()
