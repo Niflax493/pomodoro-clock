@@ -1,4 +1,5 @@
 from time import ticks_ms, ticks_diff
+from hardware import lcd
 import sys
 
 HOLD_TIME_MS = 2000
@@ -17,6 +18,7 @@ class PowerControl:
 
             elif ticks_diff(ticks_ms(), self.press_start) >= HOLD_TIME_MS:
                 print("Shutting down...")
+                lcd.clear()
                 sys.exit()
 
         else:
