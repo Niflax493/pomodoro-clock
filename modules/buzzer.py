@@ -14,17 +14,19 @@ class Buzzer:
 
     def play_melody(self):
 
-        # Mettre ici les notes de la melodie d'alarme
         notes = [
-            (440, 300), # A4
-            (523, 300), # C5
-            (659, 300), # E5
+            (523, 120),  # C5
+            (659, 120),  # E5
+            (784, 120),  # G5
+            (1047, 250)  # C6
         ]
 
-        for frequency, duration in notes:
-            self.play_note(frequency, duration)
-            # sleep_ms(100)
+        for repeat in range(2):
+            for frequency, duration in notes:
+                self.play_note(frequency, duration)
 
+            if repeat == 0:
+                sleep_ms(250)
 
     def stop(self):
         self.pwm.duty_u16(0)

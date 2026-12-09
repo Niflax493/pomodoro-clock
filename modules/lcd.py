@@ -1,7 +1,7 @@
 from machine import Pin, PWM
 from time import sleep_ms, sleep_us
 
-CONSTRASTE = 0.5
+CONSTRASTE = 0.0
  
 class LCD:
     def __init__(self, 
@@ -70,5 +70,6 @@ class LCD:
         self.command(0x80 | (offsets[row] + col))
  
     def putstr(self, text):
+        print(text)
         for ch in text:
             self._send(ord(ch), 1)
