@@ -1,7 +1,6 @@
 from hardware import *
 import modules.menus as menus
 from modules.pomodoro_timer import IDLE
-from time import sleep
 from modules.power_control import PowerControl
 
 power_control = PowerControl(power_btn)
@@ -37,7 +36,6 @@ while True:
         # --- Navigation dans les menus ---
         if select_btn.is_clicked():
             menus.current_menu.go_next()
-            sleep(0.2)
 
         if next_btn.is_clicked():
             menus.current_menu.run_current_option()

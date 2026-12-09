@@ -1,4 +1,5 @@
 from machine import Pin
+from time import sleep
 
 class Button:
     def __init__(self, pin):
@@ -12,6 +13,7 @@ class Button:
     def update(self):
         self.prev_val = self.curr_val
         self.curr_val = self._pressed()
+        sleep(0.2)
 
     def is_clicked(self):    # vient d'être appuyé
         return self.curr_val and not self.prev_val
