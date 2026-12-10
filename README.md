@@ -54,9 +54,8 @@ Le schéma ci-dessous présente les connexions entre les composants et l'Arduino
 ### 1. Préparer le matériel
 
 1. Brancher le matériel selon le schéma.
-2. Vérifier les connexion avant de commencer.
-
-[À réviser]
+2. Vérifier les connexions avant de commencer.
+3. Utiliser un câble USB pour connecter l'Arduino Nano ESP32 à l'ordinateur.
 
 ### 2. Obtenir le code source
 
@@ -70,41 +69,46 @@ Il est également possible de télécharger le projet au format ZIP depuis GitHu
 
 ### 3. Préparer l'environnement logiciel
 
-- Installer [Visual Studio Code](https://code.visualstudio.com/).
-- Installer l'extention PyMakr.
-- Installer MicroPython sur l'Arduino Nano ESP32, si ce n'est pas déjà fait.
-- Connecter la carte à l'ordinateur et configurer la connexion dans PyMakr.
-
-[Note: Mettre d'autres détails de configuration]
+Les logiciels et outils suivants sont nécessaires:
+- [Visual Studio Code](https://code.visualstudio.com/), pour consulter et modifier le code source.
+- L'extention **PyMakr** pour communiquer avec la carte.
+- Le micrologiciel **MicroPython**, qui doit être installé sur l'Arduino Nano ESP32.
 
 ### 4. Exécuter le programme
 
-[À faire]
+1. Dans PyMakr, téléverser les fichiers du projet sur l'Arduino Nano ESP32.
+2. Une fois le téléversement terminé, ouvrir le fichier `main.py`.
+3. Utiliser la commande d'exécution de PyMakr pour lancer le programme sur la carte.
+4. L'interface de l'horloge devrait alors apparaître sur l'écran LCD.
+
+Pour relancer le programme après son arrêt, il faut exécuter de nouveau main.py depuis PyMakr.
 
 ## Fonctions principales
 
-- **Mode DEFAULT:** utilise des durées prédéfinies de 25 minutes de travail et de 5 minutes de pause.
-- **Mode CUSTOM:** permet de choisir la durée des périodes de travail et de pause à l'aide du potentiomètre.
-- Présentation des informations du minuteur sur l'écran LCD.
-- Navigation dans les menus contrôle du minuteur à l'aide des boutons.
-- Utilisation du buzzer pour signaler les événements du minuteur.
-
-[À compléter au fur et à mesure]
+- **Mode DEFAULT**: utilise des durées prédéfinies de 25 minutes de travail et de 5 minutes de pause.
+- **Mode CUSTOM**: permet de choisir la durée des périodes de travail et de pause à l'aide du potentiomètre.
+- **Affichage**: présente les informations et le temps restant sur l'écran LCD.
+- **Navigation**: permet de parcourir les menus et de contrôler le minuteur à l'aide des boutons-poussoirs.
+- **Signal sonore**: utilise le buzzer pour signaler la fin d'une période.
 
 ## Limites connues
 
-- [À compléter]
+- Le bouton d'alimentation ne permet pas de démarrer le programme lorsque celui-ci est arrêté. Le lancement doit être effectué manuellement depuis PyMakr.
+- Les durées personnalisées ne sont pas conservées après un redémarrage de la carte. Elles doivent être sélectionnées de nouveau.
+- Le montage est réalisé sur une breadboard et ne possède pas de boîtier dédié. Les composants et les fils restent donc exposés.
 
 ## Crédits et mentions
 
 ### Équipe
 
-- **Camille Leclerc** - Rôle
-- **Sarah Ouakil** - Rôle
+- Camille Leclerc
+- Sarah Ouakil
+
+Un journal de contribution est également disponible dans le dépôt, dans le fichier `CONTRIBUTIONS.md`. Il présente les principales tâches réalisées par chaque membre de l'équipe.
 
 ### Déclaration d’utilisation de l’IA
 
-Avec l’accord de la personne enseignante, un outil d’intelligence artificielle générative (Claude, version [version]) a été utilisé durant le développement du projet.
+Avec l’accord de la personne enseignante, un outil d’intelligence artificielle générative (Claude, version 5.2) a été utilisé durant le développement du projet.
 
 Il a servi à obtenir des pistes de départ pour certaines parties du code, à comprendre des concepts de programmations embarquée et à déboguer certains problèmes rencontrés. Il a également été utilisé pour obtenir de l'aide avec la rédaction de la documentation, notamment la mise en forme du README.
 
