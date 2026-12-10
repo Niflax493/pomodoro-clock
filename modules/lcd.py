@@ -1,7 +1,7 @@
 from machine import Pin, PWM
 from time import sleep_ms, sleep_us
 
-CONSTRASTE = 0.0
+CONSTRASTE = 0.5
  
 class LCD:
     def __init__(self, 
